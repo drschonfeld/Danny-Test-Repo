@@ -1,6 +1,6 @@
-# Rev Ops leadership roles: 2026-11-28
+# Rev Ops leadership roles: 2026-11-29
 
-Scanned 5322 postings. **0 new** matches, 0 open matches in total.
+Scanned 5331 postings. **0 new** matches, 0 open matches in total.
 
 ## New today
 

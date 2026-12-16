@@ -1,12 +1,10 @@
-# Rev Ops leadership roles: 2026-12-15
+# Rev Ops leadership roles: 2026-12-16
 
-Scanned 5231 postings. **1 new** matches, 1 open matches in total.
+Scanned 5187 postings. **0 new** matches, 1 open matches in total.
 
 ## New today
 
-| Score | Level | Role | Company | Location | Salary | Why |
-|---|---|---|---|---|---|---|
-| 89 | Head of | [Head of Indirect GTM Operations](https://job-boards.greenhouse.io/gusto/jobs/8473732) | Gusto, Inc. | Denver, CO - Hybrid; New York, NY - Hybrid |  | core RevOps title; location: new york; mentions saas, territory, compensation, board; posted this week |
+_None._
 
 ## All open matches
 
